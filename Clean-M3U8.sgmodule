@@ -3,6 +3,7 @@
 #!desc=自动清洗各采集站 M3U8 列表开头的 TS/图片切片广告及分流优化
 #!category=Scripting
 #!author=🦋 蝴蝶影视
+# 2026-11-29 修订：移除 15 条平台级/国外 CDN 的宽泛 DIRECT，避免顶掉广告拦截与代理规则
 # Telegram群组：https://t.me/tvshare23
 # 目前已收录站点：目前已收录站点：大鸡吧、爆草留学生、塘心次元、采花大盗、蝴蝶影院、午夜影视、深夜影院、吉利猫、GDD视频、V155P视频、8K视界、桃花影视、Vostrely视频、麻豆短剧、番茄影视、美人姬、量子/暴风系、陌陌一夜情、CK百花资源、爱爱系列、麻花视频、滴滴播系列、暗夜蜜桃、久久网
 
@@ -300,12 +301,6 @@ DOMAIN-SUFFIX,yzzy31-play.com,DIRECT
 # 国内主流平台海报与图床 CDN
 DOMAIN-SUFFIX,hitv.com,DIRECT
 DOMAIN-SUFFIX,puui.qpic.cn,DIRECT
-DOMAIN-SUFFIX,hdslb.com,DIRECT
-DOMAIN-SUFFIX,ykimg.com,DIRECT
-DOMAIN-SUFFIX,iqiyipic.com,DIRECT
-DOMAIN-SUFFIX,doubanio.com,DIRECT
-DOMAIN-SUFFIX,xmcdn.com,DIRECT
-DOMAIN-SUFFIX,360.cn,DIRECT
 # 第三方影视资源站图床 CDN
 DOMAIN-SUFFIX,ffzy888.com,DIRECT
 DOMAIN-SUFFIX,liangzipic.com,DIRECT
@@ -369,7 +364,6 @@ DOMAIN,mdyy.cc,DIRECT
 # --- 海报与静态图片 CDN ---
 DOMAIN-SUFFIX,abfrkjesk.com,DIRECT
 DOMAIN-SUFFIX,sbzytpimg5.com,DIRECT
-DOMAIN-SUFFIX,alicdn.com,DIRECT
 # --- 正片 HLS / M3U8 视频切片 CDN ---
 DOMAIN-SUFFIX,bfaskcdn.com,DIRECT
 
@@ -392,7 +386,6 @@ DOMAIN-SUFFIX,honeypeach.cc,DIRECT
 DOMAIN-SUFFIX,golds1.top,DIRECT
 IP-CIDR,45.200.14.213/32,DIRECT,no-resolve
 # 正片与图片分发 CDN
-DOMAIN-SUFFIX,cloudfront.net,DIRECT
 # 动漫上游流媒体 (Hanime / HS日本4K动漫)
 DOMAIN,vdownload.hembed.com,DIRECT
 DOMAIN-SUFFIX,hembed.com,DIRECT
@@ -452,10 +445,7 @@ DOMAIN,cdn-pic.cartoonporno.cc,DIRECT
 # > 片吧影院 & 苹果CMS 媒体资源分流规则
 DOMAIN-SUFFIX,pbpb.tv,DIRECT
 DOMAIN-KEYWORD,pbpb,DIRECT
-DOMAIN-SUFFIX,mgtv.com,DIRECT
-DOMAIN-SUFFIX,qiyi.com,DIRECT
 DOMAIN-SUFFIX,v.qq.com,DIRECT
-DOMAIN-SUFFIX,youku.com,DIRECT
 
 # > 七猫短剧 & 媒体CDN直连分流
 DOMAIN-SUFFIX,bedfpk.cn,DIRECT
@@ -515,7 +505,6 @@ DOMAIN-SUFFIX,fqm3u8.cc,DIRECT
 DOMAIN-SUFFIX,fqts5.top,DIRECT
 DOMAIN-SUFFIX,123sp3.fit,DIRECT
 DOMAIN-SUFFIX,123spz.com,DIRECT
-DOMAIN-SUFFIX,dummyimage.com,DIRECT
 DOMAIN-SUFFIX,aai.123sp8.motorcycles,DIRECT
 
 # --- 桃花系列源 (THM3U8) ---
@@ -538,7 +527,6 @@ DOMAIN-SUFFIX,ffzyread.com,DIRECT
 DOMAIN-SUFFIX,ffzyread1.com,DIRECT
 DOMAIN-SUFFIX,ffzycdn.com,DIRECT
 DOMAIN-SUFFIX,lzcdn.com,DIRECT
-DOMAIN-SUFFIX,snscache.com,DIRECT
 DOMAIN-SUFFIX,ikzybf.com,DIRECT
 DOMAIN-SUFFIX,modujx.com,DIRECT
 DOMAIN-SUFFIX,hhplayer.com,DIRECT
@@ -550,10 +538,7 @@ DOMAIN-SUFFIX,bedfpk.cn,DIRECT
 DOMAIN-SUFFIX,7maoduanju.com,DIRECT
 DOMAIN-SUFFIX,pbpb.tv,DIRECT
 DOMAIN-KEYWORD,pbpb,DIRECT
-DOMAIN-SUFFIX,mgtv.com,DIRECT
-DOMAIN-SUFFIX,qiyi.com,DIRECT
 DOMAIN-SUFFIX,v.qq.com,DIRECT
-DOMAIN-SUFFIX,youku.com,DIRECT
 DOMAIN-SUFFIX,imaoyou.net,DIRECT
 DOMAIN-KEYWORD,imaoyou,DIRECT
 DOMAIN-SUFFIX,yizk.net,DIRECT
@@ -586,7 +571,6 @@ DOMAIN-SUFFIX,71352.men,DIRECT
 DOMAIN-SUFFIX,honeypeach.cc,DIRECT
 DOMAIN-SUFFIX,golds1.top,DIRECT
 IP-CIDR,45.200.14.213/32,DIRECT,no-resolve
-DOMAIN-SUFFIX,cloudfront.net,DIRECT
 DOMAIN-SUFFIX,hembed.com,DIRECT
 DOMAIN-SUFFIX,hanime1.me,DIRECT
 DOMAIN-SUFFIX,hstream.moe,DIRECT
@@ -625,7 +609,6 @@ DOMAIN-KEYWORD,hanime,DIRECT
 
 # ------xHamster------#
 # 封面海报图床与视频切片 CDN
-DOMAIN-SUFFIX,xhcdn.com,DIRECT
 
 # 核心主站、镜像分流与 API
 DOMAIN-SUFFIX,xhamster1.art,DIRECT
@@ -696,7 +679,6 @@ DOMAIN-KEYWORD,vcwaloom,DIRECT
 DOMAIN-KEYWORD,vcbrhtly,DIRECT
 
 # > 花街影院 多源图床 (直连由 Surge MITM 拦截解密)
-DOMAIN-SUFFIX,bcebos.com,DIRECT
 DOMAIN-SUFFIX,vfile.meituan.net,DIRECT
 DOMAIN-SUFFIX,ahjxjy.cn,DIRECT
 DOMAIN-SUFFIX,zhuyitai.com,DIRECT
