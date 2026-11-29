@@ -3,6 +3,7 @@
 #!desc=自动清洗各采集站 M3U8 列表开头的 TS/图片切片广告及分流优化
 #!category=Scripting
 #!author=🦋 蝴蝶影视
+# 2026-11-30 修订：hanime1.me / hembed.com / iili.io 改走国外分流
 # 2026-11-29 修订：移除 15 条平台级/国外 CDN 的宽泛 DIRECT，避免顶掉广告拦截与代理规则
 # Telegram群组：https://t.me/tvshare23
 # 目前已收录站点：目前已收录站点：大鸡吧、爆草留学生、塘心次元、采花大盗、蝴蝶影院、午夜影视、深夜影院、吉利猫、GDD视频、V155P视频、8K视界、桃花影视、Vostrely视频、麻豆短剧、番茄影视、美人姬、量子/暴风系、陌陌一夜情、CK百花资源、爱爱系列、麻花视频、滴滴播系列、暗夜蜜桃、久久网
@@ -387,9 +388,10 @@ DOMAIN-SUFFIX,golds1.top,DIRECT
 IP-CIDR,45.200.14.213/32,DIRECT,no-resolve
 # 正片与图片分发 CDN
 # 动漫上游流媒体 (Hanime / HS日本4K动漫)
-DOMAIN,vdownload.hembed.com,DIRECT
-DOMAIN-SUFFIX,hembed.com,DIRECT
-DOMAIN-SUFFIX,hanime1.me,DIRECT
+DOMAIN,vdownload.hembed.com,国外分流
+DOMAIN-SUFFIX,hembed.com,国外分流
+DOMAIN-SUFFIX,hanime1.me,国外分流
+DOMAIN-SUFFIX,iili.io,国外分流
 DOMAIN-SUFFIX,hstream.moe,DIRECT
 # 视频与直播上游节点
 DOMAIN-KEYWORD,missav,DIRECT
@@ -571,8 +573,8 @@ DOMAIN-SUFFIX,71352.men,DIRECT
 DOMAIN-SUFFIX,honeypeach.cc,DIRECT
 DOMAIN-SUFFIX,golds1.top,DIRECT
 IP-CIDR,45.200.14.213/32,DIRECT,no-resolve
-DOMAIN-SUFFIX,hembed.com,DIRECT
-DOMAIN-SUFFIX,hanime1.me,DIRECT
+DOMAIN-SUFFIX,hembed.com,国外分流
+DOMAIN-SUFFIX,hanime1.me,国外分流
 DOMAIN-SUFFIX,hstream.moe,DIRECT
 DOMAIN-KEYWORD,stripchat,DIRECT
 DOMAIN-SUFFIX,wtayty.cn,DIRECT
